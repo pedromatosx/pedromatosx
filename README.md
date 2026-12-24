@@ -31,6 +31,22 @@ Exploro tecnologias e construo projetos para colocar o aprendizado em prática.
   
 </p>
 
-## 📈 Atividade no GitHub
+## 🚀 Projetos em destaque
 
-![Contribuições no GitHub](https://ghchart.rshah.org/pedromatosx)
+**[OpenM2](https://github.com/pedromatosx/OpenM2)** — firmware comunitário para a pedaleira Sonicake Matribox II.
+
+<p align="center"><a href="https://github.com/pedromatosx/OpenM2"><img src="https://raw.githubusercontent.com/pedromatosx/pedromatosx/main/OpenM2.png" alt="OpenM2 Studio" width="500"></a></p>
+
+**[NavOS](https://pedromatosx.github.io/navos-pages/)** — mapa do campus sede da UFCG com rotas a pé.
+
+<p align="center"><a href="https://pedromatosx.github.io/navos-pages/"><img src="https://raw.githubusercontent.com/pedromatosx/pedromatosx/388014a0aaabb0d0f864f0f1fd84a77be04ee573/NavOS.png?v=388014a" alt="NavOS" width="500"></a></p>
+
+**[Cifraverso](https://pedromatosx.github.io/cifraverso-pages/)** — cifras, acordes e repertórios.
+
+<p align="center"><a href="https://pedromatosx.github.io/cifraverso-pages/"><img src="https://raw.githubusercontent.com/pedromatosx/pedromatosx/main/Cifraverso-cifra.png" alt="Cifraverso" width="500"></a></p>
+
+## 📊 Linguagens nos repositórios públicos
+
+_Percentuais por tamanho de código nos repositórios públicos._
+
+![Distribuição das linguagens nos repositórios públicos](https://github-readme-stats.vercel.app/api/top-langs/?username=pedromatosx&layout=compact&theme=github_dark&card_width=420&hide_border=true&custom_title=Linguagens%20em%20reposit%C3%B3rios%20p%C3%BAblicos)
